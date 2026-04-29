@@ -375,14 +375,14 @@
         }
         .team-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 32px;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
         }
         .team-card {
             background: linear-gradient(145deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
             border: 1px solid rgba(99,102,241,0.12);
             border-radius: 20px;
-            padding: 40px 32px;
+            padding: 32px 20px;
             text-align: center;
             transition: all 0.4s ease;
             position: relative;
@@ -405,14 +405,14 @@
             border-color: rgba(99,102,241,0.3);
         }
         .team-avatar {
-            width: 100px; height: 100px;
+            width: 90px; height: 90px;
             border-radius: 50%;
-            margin: 0 auto 20px;
+            margin: 0 auto 16px;
             background: linear-gradient(135deg, #6366f1, #a855f7);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2.5rem;
+            font-size: 2.2rem;
             color: #fff;
             font-weight: 700;
             position: relative;
@@ -426,29 +426,29 @@
             border: 3px solid #0a0a0f;
         }
         .team-card h4 {
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             font-weight: 700;
             color: #fff;
             margin-bottom: 4px;
         }
         .team-card .role {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             color: #6366f1;
             font-weight: 500;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
         .team-card .bio {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             color: #64748b;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
         .team-social {
             display: flex;
             justify-content: center;
-            gap: 12px;
+            gap: 10px;
         }
         .team-social a {
-            width: 36px; height: 36px;
+            width: 34px; height: 34px;
             border-radius: 50%;
             background: rgba(99,102,241,0.1);
             display: flex;
@@ -807,9 +807,11 @@
         }
 
         /* ===== RESPONSIVE ===== */
+        @media (max-width: 1100px) {
+            .team-grid { grid-template-columns: repeat(2, 1fr); }
+        }
         @media (max-width: 992px) {
             .about-grid { grid-template-columns: 1fr; gap: 40px; }
-            .team-grid { grid-template-columns: repeat(2, 1fr); }
             .contact-grid { grid-template-columns: 1fr; }
         }
         @media (max-width: 768px) {
@@ -910,21 +912,21 @@
                 <div class="about-image reveal">
                     <div class="team-icon"><i class="fas fa-users"></i></div>
                     <div class="floating-card">
-                        <span class="num">3</span>
+                        <span class="num">4</span>
                         <span class="label">Team<br>Members</span>
                     </div>
                 </div>
                 <div class="about-text">
                     <span class="section-label">About Us</span>
                     <h2 class="section-title">We Are TriEdge</h2>
-                    <p>We are a 3-member team of passionate developers and AI specialists dedicated to creating modern websites, intelligent AI tools, and digital solutions that help businesses grow online. Every project we deliver is built with precision, creativity, and cutting-edge technology.</p>
+                    <p>We are a 4-member team of passionate developers and AI specialists dedicated to creating modern websites, intelligent AI tools, and digital solutions that help businesses grow online. Every project we deliver is built with precision, creativity, and cutting-edge technology.</p>
                     <div class="about-stats">
                         <div class="stat-item">
                             <div class="num">20+</div>
                             <div class="desc">Projects Delivered</div>
                         </div>
                         <div class="stat-item">
-                            <div class="num">3</div>
+                            <div class="num">4</div>
                             <div class="desc">Team Experts</div>
                         </div>
                         <div class="stat-item">
@@ -942,7 +944,7 @@
         <div class="container text-center">
             <span class="section-label">Our Team</span>
             <h2 class="section-title">Meet the TriEdge Crew</h2>
-            <p class="section-subtitle mx-auto">Three specialists, one mission — building the future of the web with AI</p>
+            <p class="section-subtitle mx-auto">Four specialists, one mission — building the future of the web with AI</p>
             <div class="team-grid">
                 <!-- Member 1 -->
                 <div class="team-card reveal reveal-delay-1">
@@ -977,12 +979,27 @@
                 <!-- Member 3 -->
                 <div class="team-card reveal reveal-delay-3">
                     <div class="team-avatar">
-                        R
+                        S
                         <span class="status-dot"></span>
                     </div>
                     <h4>SAMARTH</h4>
-                    <div class="role">AI Specialist</div>
+                    <div class="role">AI Specialist &amp; Founder</div>
                     <p class="bio">Develops intelligent AI agents, ML models, and automation tools that transform businesses.</p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <!-- Member 4 — NEW -->
+                <div class="team-card reveal reveal-delay-4">
+                    <div class="team-avatar">
+                        M
+                        <span class="status-dot"></span>
+                    </div>
+                    <h4>MANJUNATH</h4>
+                    <div class="role">Security Analyst</div>
+                    <p class="bio">Specializes in penetration testing, vulnerability assessments, and securing web applications against threats.</p>
                     <div class="team-social">
                         <a href="#"><i class="fab fa-github"></i></a>
                         <a href="#"><i class="fab fa-linkedin-in"></i></a>
@@ -1081,6 +1098,13 @@
                 </div>
                 <div class="skill-item reveal reveal-delay-3">
                     <div class="skill-header">
+                        <span class="skill-name"><i class="fas fa-shield-halved"></i> Security / Pentesting</span>
+                        <span class="skill-percent">87%</span>
+                    </div>
+                    <div class="progress-bar"><div class="fill" data-width="87"></div></div>
+                </div>
+                <div class="skill-item reveal reveal-delay-4">
+                    <div class="skill-header">
                         <span class="skill-name"><i class="fas fa-chart-line"></i> SEO &amp; Performance</span>
                         <span class="skill-percent">80%</span>
                     </div>
@@ -1103,8 +1127,8 @@
                     <div class="author">
                         <div class="avatar">PK</div>
                         <div class="info">
-                            <h5>Priya Khanna</h5>
-                            <span>Founder, TechStart</span>
+                            <h5>Priya Khanna</h5
+<span>Founder, TechStart</span>
                         </div>
                     </div>
                 </div>
@@ -1166,7 +1190,14 @@
                         </div>
                     </div>
                 </div>
-                 <div class="form-group">
+                <div class="contact-form reveal reveal-delay-2">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
                                 <label for="email">Email Address</label>
                                 <input type="email" id="email" placeholder="john@example.com" required>
                             </div>
@@ -1176,14 +1207,7 @@
                             <input type="text" id="subject" placeholder="Project Inquiry">
                         </div>
                         <div class="form-group">
-                            <div class="contact-form reveal reveal-delay-2">
-                    <form id="contactForm">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="name">Your Name</label>
-                                <input type="text" id="name" placeholder="John Doe" required>
-                            </div>
-                           <label for="message">Message</label>
+                            <label for="message">Message</label>
                             <textarea id="message" placeholder="Tell us about your project..." required></textarea>
                         </div>
                         <button type="submit" class="form-submit">Send Message <i class="fas fa-paper-plane"></i></button>
